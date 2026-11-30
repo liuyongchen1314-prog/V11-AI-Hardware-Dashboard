@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T02:35:10.921706+08:00",
-  "beijing_date": "2026-11-27",
-  "market_date": "2026-11-26",
+  "generated_at": "2026-12-01T05:37:29.242849+08:00",
+  "beijing_date": "2026-12-01",
+  "market_date": "2026-11-30",
   "market_state": "未产生当日收盘｜显示最近交易日",
   "status": "有效80/80｜本轮更新80/80｜双源一致80/80",
   "source_policy": {
@@ -23,16 +23,16 @@
       "secid": "0.300308",
       "quote_symbol": "sz300308",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 430.18,
-      "prev_close": 409.0,
-      "change_pct": 5.178484107579462,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 532.19,
+      "prev_close": 516.15,
+      "change_pct": 3.1076237527850603,
+      "time": "20261130161433",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 430.18,
-        "东方财富": 430.18
+        "腾讯": 532.19,
+        "东方财富": 532.19
       },
       "stale": false
     },
@@ -45,16 +45,16 @@
       "secid": "1.688008",
       "quote_symbol": "sh688008",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 124.9,
-      "prev_close": 126.4,
-      "change_pct": -1.186708860759489,
-      "time": "20261126161449",
-      "quote_date": "2026-11-26",
+      "price": 154.04,
+      "prev_close": 144.5,
+      "change_pct": 6.602076124567469,
+      "time": "20261130161451",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 124.9,
-        "东方财富": 124.9
+        "腾讯": 154.04,
+        "东方财富": 154.04
       },
       "stale": false
     },
@@ -67,16 +67,16 @@
       "secid": "0.002371",
       "quote_symbol": "sz002371",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 479.44,
-      "prev_close": 495.0,
-      "change_pct": -3.143434343434348,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 580.12,
+      "prev_close": 527.38,
+      "change_pct": 10.000379233190483,
+      "time": "20261130161442",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 479.44,
-        "东方财富": 479.44
+        "腾讯": 580.12,
+        "东方财富": 580.12
       },
       "stale": false
     },
@@ -89,16 +89,16 @@
       "secid": "116.00522",
       "quote_symbol": "hk00522",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 80.65,
-      "prev_close": 79.95,
-      "change_pct": 0.8755472170106415,
-      "time": "2026/11/26 16:08:07",
-      "quote_date": "2026-11-26",
+      "price": 92.3,
+      "prev_close": 86.7,
+      "change_pct": 6.459054209919257,
+      "time": "2026/11/30 16:08:22",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 80.65,
-        "东方财富": 80.65
+        "腾讯": 92.3,
+        "东方财富": 92.3
       },
       "stale": false
     },
@@ -111,16 +111,16 @@
       "secid": "1.601138",
       "quote_symbol": "sh601138",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 41.0,
-      "prev_close": 39.61,
-      "change_pct": 3.509214844736186,
-      "time": "20261126161451",
-      "quote_date": "2026-11-26",
+      "price": 45.79,
+      "prev_close": 44.74,
+      "change_pct": 2.346893160482777,
+      "time": "20261130161500",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 41.0,
-        "东方财富": 41.0
+        "腾讯": 45.79,
+        "东方财富": 45.79
       },
       "stale": false
     },
@@ -133,16 +133,16 @@
       "secid": "0.300502",
       "quote_symbol": "sz300502",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 189.03,
-      "prev_close": 181.3,
-      "change_pct": 4.263651406508551,
-      "time": "20261126161415",
-      "quote_date": "2026-11-26",
+      "price": 240.4,
+      "prev_close": 226.84,
+      "change_pct": 5.97778169634986,
+      "time": "20261130161415",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 189.03,
-        "东方财富": 189.03
+        "腾讯": 240.4,
+        "东方财富": 240.4
       },
       "stale": false
     },
@@ -155,16 +155,16 @@
       "secid": "0.002463",
       "quote_symbol": "sz002463",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 81.09,
-      "prev_close": 79.49,
-      "change_pct": 2.0128318027424985,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 95.9,
+      "prev_close": 89.2,
+      "change_pct": 7.5112107623318325,
+      "time": "20261130161448",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 81.09,
-        "东方财富": 81.09
+        "腾讯": 95.9,
+        "东方财富": 95.9
       },
       "stale": false
     },
@@ -177,16 +177,16 @@
       "secid": "1.601869",
       "quote_symbol": "sh601869",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 201.31,
-      "prev_close": 198.1,
-      "change_pct": 1.6203937405350866,
-      "time": "20261126161456",
-      "quote_date": "2026-11-26",
+      "price": 243.58,
+      "prev_close": 221.44,
+      "change_pct": 9.998193641618514,
+      "time": "20261130161458",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 201.31,
-        "东方财富": 201.31
+        "腾讯": 243.58,
+        "东方财富": 243.58
       },
       "stale": false
     },
@@ -199,16 +199,16 @@
       "secid": "1.600183",
       "quote_symbol": "sh600183",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 61.85,
-      "prev_close": 58.43,
-      "change_pct": 5.853157624507954,
-      "time": "20261126161500",
-      "quote_date": "2026-11-26",
+      "price": 74.84,
+      "prev_close": 68.04,
+      "change_pct": 9.994121105232212,
+      "time": "20261130161449",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 61.85,
-        "东方财富": 61.85
+        "腾讯": 74.84,
+        "东方财富": 74.84
       },
       "stale": false
     },
@@ -221,16 +221,16 @@
       "secid": "0.300394",
       "quote_symbol": "sz300394",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 133.99,
-      "prev_close": 130.87,
-      "change_pct": 2.3840452357301256,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 163.27,
+      "prev_close": 160.52,
+      "change_pct": 1.713182157986548,
+      "time": "20261130161439",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 133.99,
-        "东方财富": 133.99
+        "腾讯": 163.27,
+        "东方财富": 163.27
       },
       "stale": false
     },
@@ -243,16 +243,16 @@
       "secid": "1.688041",
       "quote_symbol": "sh688041",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 157.88,
-      "prev_close": 157.95,
-      "change_pct": -0.044317822095596426,
-      "time": "20261126161455",
-      "quote_date": "2026-11-26",
+      "price": 199.7,
+      "prev_close": 186.37,
+      "change_pct": 7.152438697215202,
+      "time": "20261130161450",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 157.88,
-        "东方财富": 157.88
+        "腾讯": 199.7,
+        "东方财富": 199.7
       },
       "stale": false
     },
@@ -265,16 +265,16 @@
       "secid": "1.688256",
       "quote_symbol": "sh688256",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 942.85,
-      "prev_close": 907.9,
-      "change_pct": 3.8495429012005866,
-      "time": "20261126161444",
-      "quote_date": "2026-11-26",
+      "price": 1144.99,
+      "prev_close": 1118.99,
+      "change_pct": 2.3235238920812584,
+      "time": "20261130161432",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 942.85,
-        "东方财富": 942.85
+        "腾讯": 1144.99,
+        "东方财富": 1144.99
       },
       "stale": false
     },
@@ -287,16 +287,16 @@
       "secid": "0.002916",
       "quote_symbol": "sz002916",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 204.47,
-      "prev_close": 196.96,
-      "change_pct": 3.8129569455727097,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 247.41,
+      "prev_close": 224.92,
+      "change_pct": 9.999110794949328,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 204.47,
-        "东方财富": 204.47
+        "腾讯": 247.41,
+        "东方财富": 247.41
       },
       "stale": false
     },
@@ -309,16 +309,16 @@
       "secid": "1.688012",
       "quote_symbol": "sh688012",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 224.25,
-      "prev_close": 239.9,
-      "change_pct": -6.52355147978324,
-      "time": "20261126161449",
-      "quote_date": "2026-11-26",
+      "price": 286.02,
+      "prev_close": 269.1,
+      "change_pct": 6.287625418060183,
+      "time": "20261130161438",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 224.25,
-        "东方财富": 224.25
+        "腾讯": 286.02,
+        "东方财富": 286.02
       },
       "stale": false
     },
@@ -331,16 +331,16 @@
       "secid": "0.000977",
       "quote_symbol": "sz000977",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 42.55,
-      "prev_close": 42.1,
-      "change_pct": 1.0688836104512989,
-      "time": "20261126161500",
-      "quote_date": "2026-11-26",
+      "price": 49.76,
+      "prev_close": 46.81,
+      "change_pct": 6.302072206793419,
+      "time": "20261130161500",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 42.55,
-        "东方财富": 42.55
+        "腾讯": 49.76,
+        "东方财富": 49.76
       },
       "stale": false
     },
@@ -353,16 +353,16 @@
       "secid": "0.000938",
       "quote_symbol": "sz000938",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 21.43,
-      "prev_close": 20.96,
-      "change_pct": 2.2423664122137366,
-      "time": "20261126161451",
-      "quote_date": "2026-11-26",
+      "price": 25.63,
+      "prev_close": 23.57,
+      "change_pct": 8.739923631735259,
+      "time": "20261130161442",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 21.43,
-        "东方财富": 21.43
+        "腾讯": 25.63,
+        "东方财富": 25.63
       },
       "stale": false
     },
@@ -375,16 +375,16 @@
       "secid": "0.301269",
       "quote_symbol": "sz301269",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 88.32,
-      "prev_close": 86.38,
-      "change_pct": 2.2458902523732283,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 110.03,
+      "prev_close": 101.59,
+      "change_pct": 8.30790432129147,
+      "time": "20261130161433",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 88.32,
-        "东方财富": 88.32
+        "腾讯": 110.03,
+        "东方财富": 110.03
       },
       "stale": false
     },
@@ -397,16 +397,16 @@
       "secid": "1.603019",
       "quote_symbol": "sh603019",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 69.14,
-      "prev_close": 70.97,
-      "change_pct": -2.5785543187262228,
-      "time": "20261126161448",
-      "quote_date": "2026-11-26",
+      "price": 79.73,
+      "prev_close": 76.05,
+      "change_pct": 4.8389217619986935,
+      "time": "20261130161439",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 69.14,
-        "东方财富": 69.14
+        "腾讯": 79.73,
+        "东方财富": 79.73
       },
       "stale": false
     },
@@ -419,16 +419,16 @@
       "secid": "1.688498",
       "quote_symbol": "sh688498",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 587.0,
-      "prev_close": 571.0,
-      "change_pct": 2.8021015761821255,
-      "time": "20261126161442",
-      "quote_date": "2026-11-26",
+      "price": 816.0,
+      "prev_close": 704.4,
+      "change_pct": 15.843270868824533,
+      "time": "20261130161452",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 587.0,
-        "东方财富": 587.0
+        "腾讯": 816.0,
+        "东方财富": 816.0
       },
       "stale": false
     },
@@ -441,16 +441,16 @@
       "secid": "1.603986",
       "quote_symbol": "sh603986",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 197.58,
-      "prev_close": 198.28,
-      "change_pct": -0.3530361105507307,
-      "time": "20261126161500",
-      "quote_date": "2026-11-26",
+      "price": 239.07,
+      "prev_close": 217.34,
+      "change_pct": 9.998159565657483,
+      "time": "20261130161448",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 197.58,
-        "东方财富": 197.58
+        "腾讯": 239.07,
+        "东方财富": 239.07
       },
       "stale": false
     },
@@ -463,16 +463,16 @@
       "secid": "0.000988",
       "quote_symbol": "sz000988",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 58.65,
-      "prev_close": 58.2,
-      "change_pct": 0.773195876288657,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 70.97,
+      "prev_close": 64.52,
+      "change_pct": 9.996900185988844,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 58.65,
-        "东方财富": 58.65
+        "腾讯": 70.97,
+        "东方财富": 70.97
       },
       "stale": false
     },
@@ -485,16 +485,16 @@
       "secid": "0.002281",
       "quote_symbol": "sz002281",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 79.14,
-      "prev_close": 78.13,
-      "change_pct": 1.292717266094967,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 95.76,
+      "prev_close": 87.05,
+      "change_pct": 10.005743825387725,
+      "time": "20261130161433",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 79.14,
-        "东方财富": 79.14
+        "腾讯": 95.76,
+        "东方财富": 95.76
       },
       "stale": false
     },
@@ -507,16 +507,16 @@
       "secid": "1.600406",
       "quote_symbol": "sh600406",
       "chain": "液冷 / 电源 / AI电力系统",
-      "price": 24.59,
-      "prev_close": 24.6,
-      "change_pct": -0.04065040650407248,
-      "time": "20261126161447",
-      "quote_date": "2026-11-26",
+      "price": 24.47,
+      "prev_close": 24.81,
+      "change_pct": -1.3704151551793609,
+      "time": "20261130161450",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 24.59,
-        "东方财富": 24.59
+        "腾讯": 24.47,
+        "东方财富": 24.47
       },
       "stale": false
     },
@@ -529,16 +529,16 @@
       "secid": "0.002475",
       "quote_symbol": "sz002475",
       "chain": "高速铜缆 / 连接器",
-      "price": 46.4,
-      "prev_close": 46.47,
-      "change_pct": -0.1506348181622541,
-      "time": "20261126161451",
-      "quote_date": "2026-11-26",
+      "price": 51.02,
+      "prev_close": 50.6,
+      "change_pct": 0.8300395256916948,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 46.4,
-        "东方财富": 46.4
+        "腾讯": 51.02,
+        "东方财富": 51.02
       },
       "stale": false
     },
@@ -551,16 +551,16 @@
       "secid": "0.002837",
       "quote_symbol": "sz002837",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 30.58,
-      "prev_close": 30.7,
-      "change_pct": -0.3908794788273662,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 37.0,
+      "prev_close": 33.64,
+      "change_pct": 9.98810939357908,
+      "time": "20261130161454",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 30.58,
-        "东方财富": 30.58
+        "腾讯": 37.0,
+        "东方财富": 37.0
       },
       "stale": false
     },
@@ -573,16 +573,16 @@
       "secid": "0.300476",
       "quote_symbol": "sz300476",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 123.7,
-      "prev_close": 121.49,
-      "change_pct": 1.81907975965101,
-      "time": "20261126161448",
-      "quote_date": "2026-11-26",
+      "price": 145.86,
+      "prev_close": 142.36,
+      "change_pct": 2.45855577409384,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 123.7,
-        "东方财富": 123.7
+        "腾讯": 145.86,
+        "东方财富": 145.86
       },
       "stale": false
     },
@@ -595,16 +595,16 @@
       "secid": "116.09660",
       "quote_symbol": "hk09660",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 2.84,
-      "prev_close": 2.845,
-      "change_pct": -0.17574692442883233,
-      "time": "2026/11/26 16:08:11",
-      "quote_date": "2026-11-26",
+      "price": 3.295,
+      "prev_close": 3.13,
+      "change_pct": 5.271565495207664,
+      "time": "2026/11/30 16:08:22",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 2.84,
-        "东方财富": 2.84
+        "腾讯": 3.295,
+        "东方财富": 3.295
       },
       "stale": false
     },
@@ -617,16 +617,16 @@
       "secid": "1.603893",
       "quote_symbol": "sh603893",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 192.47,
-      "prev_close": 193.69,
-      "change_pct": -0.6298724766379271,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 232.89,
+      "prev_close": 211.72,
+      "change_pct": 9.999055356130725,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 192.47,
-        "东方财富": 192.47
+        "腾讯": 232.89,
+        "东方财富": 232.89
       },
       "stale": false
     },
@@ -639,16 +639,16 @@
       "secid": "1.688521",
       "quote_symbol": "sh688521",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 74.84,
-      "prev_close": 75.55,
-      "change_pct": -0.9397749834546554,
-      "time": "20261126161452",
-      "quote_date": "2026-11-26",
+      "price": 100.44,
+      "prev_close": 89.81,
+      "change_pct": 11.836098430018914,
+      "time": "20261130161454",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 74.84,
-        "东方财富": 74.84
+        "腾讯": 100.44,
+        "东方财富": 100.44
       },
       "stale": false
     },
@@ -661,16 +661,16 @@
       "secid": "0.002409",
       "quote_symbol": "sz002409",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 72.85,
-      "prev_close": 71.68,
-      "change_pct": 1.6322544642856984,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 88.15,
+      "prev_close": 80.14,
+      "change_pct": 9.995008734714261,
+      "time": "20261130161427",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 72.85,
-        "东方财富": 72.85
+        "腾讯": 88.15,
+        "东方财富": 88.15
       },
       "stale": false
     },
@@ -683,16 +683,16 @@
       "secid": "1.688082",
       "quote_symbol": "sh688082",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 204.0,
-      "prev_close": 209.03,
-      "change_pct": -2.406353155049512,
-      "time": "20261126161446",
-      "quote_date": "2026-11-26",
+      "price": 277.89,
+      "prev_close": 244.8,
+      "change_pct": 13.517156862745082,
+      "time": "20261130161434",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 204.0,
-        "东方财富": 204.0
+        "腾讯": 277.89,
+        "东方财富": 277.89
       },
       "stale": false
     },
@@ -705,16 +705,16 @@
       "secid": "0.002028",
       "quote_symbol": "sz002028",
       "chain": "液冷 / 电源 / AI电力系统",
-      "price": 100.91,
-      "prev_close": 102.67,
-      "change_pct": -1.714230057465671,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 113.9,
+      "prev_close": 107.92,
+      "change_pct": 5.541141586360276,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 100.91,
-        "东方财富": 100.91
+        "腾讯": 113.9,
+        "东方财富": 113.9
       },
       "stale": false
     },
@@ -727,16 +727,16 @@
       "secid": "0.300548",
       "quote_symbol": "sz300548",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 102.11,
-      "prev_close": 102.3,
-      "change_pct": -0.1857282502443769,
-      "time": "20261126161421",
-      "quote_date": "2026-11-26",
+      "price": 134.73,
+      "prev_close": 121.13,
+      "change_pct": 11.227606703541637,
+      "time": "20261130161454",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 102.11,
-        "东方财富": 102.11
+        "腾讯": 134.73,
+        "东方财富": 134.73
       },
       "stale": false
     },
@@ -749,16 +749,16 @@
       "secid": "1.600522",
       "quote_symbol": "sh600522",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 21.0,
-      "prev_close": 20.79,
-      "change_pct": 1.0101010101010166,
-      "time": "20261126161439",
-      "quote_date": "2026-11-26",
+      "price": 24.61,
+      "prev_close": 22.95,
+      "change_pct": 7.23311546840959,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 21.0,
-        "东方财富": 21.0
+        "腾讯": 24.61,
+        "东方财富": 24.61
       },
       "stale": false
     },
@@ -771,16 +771,16 @@
       "secid": "1.688019",
       "quote_symbol": "sh688019",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 190.71,
-      "prev_close": 195.86,
-      "change_pct": -2.6294291841110984,
-      "time": "20261126161453",
-      "quote_date": "2026-11-26",
+      "price": 246.01,
+      "prev_close": 228.85,
+      "change_pct": 7.4983613720777775,
+      "time": "20261130161452",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 190.71,
-        "东方财富": 190.71
+        "腾讯": 246.01,
+        "东方财富": 246.01
       },
       "stale": false
     },
@@ -793,16 +793,16 @@
       "secid": "1.688629",
       "quote_symbol": "sh688629",
       "chain": "高速铜缆 / 连接器",
-      "price": 92.5,
-      "prev_close": 83.06,
-      "change_pct": 11.365278112208044,
-      "time": "20261126161458",
-      "quote_date": "2026-11-26",
+      "price": 133.2,
+      "prev_close": 111.0,
+      "change_pct": 19.999999999999996,
+      "time": "20261130161446",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 92.5,
-        "东方财富": 92.5
+        "腾讯": 133.2,
+        "东方财富": 133.2
       },
       "stale": false
     },
@@ -815,16 +815,16 @@
       "secid": "0.001389",
       "quote_symbol": "sz001389",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 82.37,
-      "prev_close": 79.5,
-      "change_pct": 3.610062893081767,
-      "time": "20261126161500",
-      "quote_date": "2026-11-26",
+      "price": 97.85,
+      "prev_close": 90.61,
+      "change_pct": 7.990288047676852,
+      "time": "20261130161500",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 82.37,
-        "东方财富": 82.37
+        "腾讯": 97.85,
+        "东方财富": 97.85
       },
       "stale": false
     },
@@ -837,16 +837,16 @@
       "secid": "1.600487",
       "quote_symbol": "sh600487",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 34.66,
-      "prev_close": 34.2,
-      "change_pct": 1.3450292397660712,
-      "time": "20261126161452",
-      "quote_date": "2026-11-26",
+      "price": 41.94,
+      "prev_close": 38.13,
+      "change_pct": 9.992132179386303,
+      "time": "20261130161456",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 34.66,
-        "东方财富": 34.66
+        "腾讯": 41.94,
+        "东方财富": 41.94
       },
       "stale": false
     },
@@ -859,16 +859,16 @@
       "secid": "0.002049",
       "quote_symbol": "sz002049",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 45.56,
-      "prev_close": 46.2,
-      "change_pct": -1.3852813852813894,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 51.07,
+      "prev_close": 49.3,
+      "change_pct": 3.5902636916835817,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 45.56,
-        "东方财富": 45.56
+        "腾讯": 51.07,
+        "东方财富": 51.07
       },
       "stale": false
     },
@@ -881,16 +881,16 @@
       "secid": "1.688072",
       "quote_symbol": "sh688072",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 456.14,
-      "prev_close": 466.66,
-      "change_pct": -2.25431791882742,
-      "time": "20261126161448",
-      "quote_date": "2026-11-26",
+      "price": 606.0,
+      "prev_close": 547.37,
+      "change_pct": 10.711219102252588,
+      "time": "20261130161500",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 456.14,
-        "东方财富": 456.14
+        "腾讯": 606.0,
+        "东方财富": 606.0
       },
       "stale": false
     },
@@ -903,16 +903,16 @@
       "secid": "1.688120",
       "quote_symbol": "sh688120",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 181.54,
-      "prev_close": 193.01,
-      "change_pct": -5.9426972695715286,
-      "time": "20261126161459",
-      "quote_date": "2026-11-26",
+      "price": 242.5,
+      "prev_close": 217.85,
+      "change_pct": 11.3151250860684,
+      "time": "20261130161447",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 181.54,
-        "东方财富": 181.54
+        "腾讯": 242.5,
+        "东方财富": 242.5
       },
       "stale": false
     },
@@ -925,16 +925,16 @@
       "secid": "1.603501",
       "quote_symbol": "sh603501",
       "chain": "物理AI核心硬件",
-      "price": 82.0,
-      "prev_close": 83.84,
-      "change_pct": -2.194656488549618,
-      "time": "20261126161452",
-      "quote_date": "2026-11-26",
+      "price": 84.19,
+      "prev_close": 86.5,
+      "change_pct": -2.67052023121388,
+      "time": "20261130161446",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 82.0,
-        "东方财富": 82.0
+        "腾讯": 84.19,
+        "东方财富": 84.19
       },
       "stale": false
     },
@@ -947,16 +947,16 @@
       "secid": "1.603083",
       "quote_symbol": "sh603083",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 96.03,
-      "prev_close": 96.0,
-      "change_pct": 0.031249999999993783,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 115.01,
+      "prev_close": 105.63,
+      "change_pct": 8.880053015241884,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 96.03,
-        "东方财富": 96.03
+        "腾讯": 115.01,
+        "东方财富": 115.01
       },
       "stale": false
     },
@@ -969,16 +969,16 @@
       "secid": "0.002156",
       "quote_symbol": "sz002156",
       "chain": "AI芯片 / ASIC / 端侧算力",
-      "price": 36.48,
-      "prev_close": 36.01,
-      "change_pct": 1.305193001943894,
-      "time": "20261126161448",
-      "quote_date": "2026-11-26",
+      "price": 44.14,
+      "prev_close": 40.13,
+      "change_pct": 9.992524296037875,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 36.48,
-        "东方财富": 36.48
+        "腾讯": 44.14,
+        "东方财富": 44.14
       },
       "stale": false
     },
@@ -991,16 +991,16 @@
       "secid": "1.600584",
       "quote_symbol": "sh600584",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 47.8,
-      "prev_close": 47.19,
-      "change_pct": 1.2926467471922054,
-      "time": "20261126161450",
-      "quote_date": "2026-11-26",
+      "price": 57.84,
+      "prev_close": 52.58,
+      "change_pct": 10.003803727653104,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 47.8,
-        "东方财富": 47.8
+        "腾讯": 57.84,
+        "东方财富": 57.84
       },
       "stale": false
     },
@@ -1013,16 +1013,16 @@
       "secid": "0.002179",
       "quote_symbol": "sz002179",
       "chain": "高速铜缆 / 连接器",
-      "price": 32.49,
-      "prev_close": 32.7,
-      "change_pct": -0.6422018348623881,
-      "time": "20261126161454",
-      "quote_date": "2026-11-26",
+      "price": 36.19,
+      "prev_close": 34.66,
+      "change_pct": 4.414310444316216,
+      "time": "20261130161439",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 32.49,
-        "东方财富": 32.49
+        "腾讯": 36.19,
+        "东方财富": 36.19
       },
       "stale": false
     },
@@ -1035,16 +1035,16 @@
       "secid": "116.06088",
       "quote_symbol": "hk06088",
       "chain": "高速铜缆 / 连接器",
-      "price": 2.09,
-      "prev_close": 2.04,
-      "change_pct": 2.450980392156854,
-      "time": "2026/11/26 16:08:11",
-      "quote_date": "2026-11-26",
+      "price": 2.385,
+      "prev_close": 2.275,
+      "change_pct": 4.83516483516484,
+      "time": "2026/11/30 16:08:18",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 2.09,
-        "东方财富": 2.09
+        "腾讯": 2.385,
+        "东方财富": 2.385
       },
       "stale": false
     },
@@ -1057,16 +1057,16 @@
       "secid": "0.000063",
       "quote_symbol": "sz000063",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 25.66,
-      "prev_close": 25.43,
-      "change_pct": 0.9044435705859222,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 28.18,
+      "prev_close": 27.35,
+      "change_pct": 3.034734917733073,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 25.66,
-        "东方财富": 25.66
+        "腾讯": 28.18,
+        "东方财富": 28.18
       },
       "stale": false
     },
@@ -1079,16 +1079,16 @@
       "secid": "1.688668",
       "quote_symbol": "sh688668",
       "chain": "高速铜缆 / 连接器",
-      "price": 79.65,
-      "prev_close": 79.52,
-      "change_pct": 0.1634808853118841,
-      "time": "20261126161438",
-      "quote_date": "2026-11-26",
+      "price": 105.29,
+      "prev_close": 95.58,
+      "change_pct": 10.159029085582771,
+      "time": "20261130161456",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 79.65,
-        "东方财富": 79.65
+        "腾讯": 105.29,
+        "东方财富": 105.29
       },
       "stale": false
     },
@@ -1101,16 +1101,16 @@
       "secid": "0.002335",
       "quote_symbol": "sz002335",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 20.97,
-      "prev_close": 21.13,
-      "change_pct": -0.7572172266919086,
-      "time": "20261126161415",
-      "quote_date": "2026-11-26",
+      "price": 24.39,
+      "prev_close": 23.07,
+      "change_pct": 5.721716514954478,
+      "time": "20261130161421",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 20.97,
-        "东方财富": 20.97
+        "腾讯": 24.39,
+        "东方财富": 24.39
       },
       "stale": false
     },
@@ -1123,16 +1123,16 @@
       "secid": "1.688702",
       "quote_symbol": "sh688702",
       "chain": "AI网络 / 交换芯片 / 设备",
-      "price": 163.6,
-      "prev_close": 157.08,
-      "change_pct": 4.150751209574732,
-      "time": "20261126161438",
-      "quote_date": "2026-11-26",
+      "price": 228.87,
+      "prev_close": 196.32,
+      "change_pct": 16.580073349633253,
+      "time": "20261130161459",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 163.6,
-        "东方财富": 163.6
+        "腾讯": 228.87,
+        "东方财富": 228.87
       },
       "stale": false
     },
@@ -1145,16 +1145,16 @@
       "secid": "0.300570",
       "quote_symbol": "sz300570",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 95.57,
-      "prev_close": 94.57,
-      "change_pct": 1.0574177857671563,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 120.55,
+      "prev_close": 112.12,
+      "change_pct": 7.518729932215473,
+      "time": "20261130161415",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 95.57,
-        "东方财富": 95.57
+        "腾讯": 120.55,
+        "东方财富": 120.55
       },
       "stale": false
     },
@@ -1167,16 +1167,16 @@
       "secid": "0.300054",
       "quote_symbol": "sz300054",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 52.2,
-      "prev_close": 53.33,
-      "change_pct": -2.1188824301518805,
-      "time": "20261126161418",
-      "quote_date": "2026-11-26",
+      "price": 66.8,
+      "prev_close": 62.05,
+      "change_pct": 7.655116841257059,
+      "time": "20261130161439",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 52.2,
-        "东方财富": 52.2
+        "腾讯": 66.8,
+        "东方财富": 66.8
       },
       "stale": false
     },
@@ -1189,16 +1189,16 @@
       "secid": "0.000400",
       "quote_symbol": "sz000400",
       "chain": "液冷 / 电源 / AI电力系统",
-      "price": 25.9,
-      "prev_close": 25.6,
-      "change_pct": 1.1718749999999778,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 26.85,
+      "prev_close": 26.12,
+      "change_pct": 2.7947932618683113,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 25.9,
-        "东方财富": 25.9
+        "腾讯": 26.85,
+        "东方财富": 26.85
       },
       "stale": false
     },
@@ -1211,16 +1211,16 @@
       "secid": "0.002851",
       "quote_symbol": "sz002851",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 60.13,
-      "prev_close": 60.4,
-      "change_pct": -0.4470198675496584,
-      "time": "20261126161412",
-      "quote_date": "2026-11-26",
+      "price": 72.72,
+      "prev_close": 66.14,
+      "change_pct": 9.948593891744784,
+      "time": "20261130161403",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 60.13,
-        "东方财富": 60.13
+        "腾讯": 72.72,
+        "东方财富": 72.72
       },
       "stale": false
     },
@@ -1233,16 +1233,16 @@
       "secid": "116.00992",
       "quote_symbol": "hk00992",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 16.79,
-      "prev_close": 16.22,
-      "change_pct": 3.5141800246609067,
-      "time": "2026/11/26 16:08:11",
-      "quote_date": "2026-11-26",
+      "price": 19.04,
+      "prev_close": 18.3,
+      "change_pct": 4.043715846994522,
+      "time": "2026/11/30 16:08:22",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 16.79,
-        "东方财富": 16.79
+        "腾讯": 19.04,
+        "东方财富": 19.04
       },
       "stale": false
     },
@@ -1255,16 +1255,16 @@
       "secid": "1.688183",
       "quote_symbol": "sh688183",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 80.5,
-      "prev_close": 75.24,
-      "change_pct": 6.990962254120148,
-      "time": "20261126161447",
-      "quote_date": "2026-11-26",
+      "price": 98.31,
+      "prev_close": 95.65,
+      "change_pct": 2.7809722948248794,
+      "time": "20261130161456",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 80.5,
-        "东方财富": 80.5
+        "腾讯": 98.31,
+        "东方财富": 98.31
       },
       "stale": false
     },
@@ -1277,16 +1277,16 @@
       "secid": "1.688981",
       "quote_symbol": "sh688981",
       "chain": "其他AI硬件基础设施",
-      "price": 116.5,
-      "prev_close": 122.0,
-      "change_pct": -4.508196721311474,
-      "time": "20261126161438",
-      "quote_date": "2026-11-26",
+      "price": 135.68,
+      "prev_close": 134.42,
+      "change_pct": 0.9373605118286221,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 116.5,
-        "东方财富": 116.5
+        "腾讯": 135.68,
+        "东方财富": 135.68
       },
       "stale": false
     },
@@ -1299,16 +1299,16 @@
       "secid": "1.688313",
       "quote_symbol": "sh688313",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 72.68,
-      "prev_close": 72.8,
-      "change_pct": -0.16483516483515315,
-      "time": "20261126161459",
-      "quote_date": "2026-11-26",
+      "price": 98.98,
+      "prev_close": 87.22,
+      "change_pct": 13.483146067415742,
+      "time": "20261130161449",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 72.68,
-        "东方财富": 72.68
+        "腾讯": 98.98,
+        "东方财富": 98.98
       },
       "stale": false
     },
@@ -1321,16 +1321,16 @@
       "secid": "0.300346",
       "quote_symbol": "sz300346",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 37.13,
-      "prev_close": 37.52,
-      "change_pct": -1.0394456289978704,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 46.63,
+      "prev_close": 44.34,
+      "change_pct": 5.164636896707253,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 37.13,
-        "东方财富": 37.13
+        "腾讯": 46.63,
+        "东方财富": 46.63
       },
       "stale": false
     },
@@ -1343,16 +1343,16 @@
       "secid": "0.300620",
       "quote_symbol": "sz300620",
       "chain": "AI网络 / 光互连 / CPO",
-      "price": 172.55,
-      "prev_close": 165.56,
-      "change_pct": 4.2220343078038125,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 213.99,
+      "prev_close": 201.05,
+      "change_pct": 6.4362098980353055,
+      "time": "20261130161448",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 172.55,
-        "东方财富": 172.55
+        "腾讯": 213.99,
+        "东方财富": 213.99
       },
       "stale": false
     },
@@ -1365,16 +1365,16 @@
       "secid": "0.300124",
       "quote_symbol": "sz300124",
       "chain": "物理AI核心硬件",
-      "price": 51.8,
-      "prev_close": 52.23,
-      "change_pct": -0.8232816389048381,
-      "time": "20261126161451",
-      "quote_date": "2026-11-26",
+      "price": 56.4,
+      "prev_close": 55.2,
+      "change_pct": 2.1739130434782483,
+      "time": "20261130161421",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 51.8,
-        "东方财富": 51.8
+        "腾讯": 56.4,
+        "东方财富": 56.4
       },
       "stale": false
     },
@@ -1387,16 +1387,16 @@
       "secid": "1.688213",
       "quote_symbol": "sh688213",
       "chain": "物理AI核心硬件",
-      "price": 87.5,
-      "prev_close": 95.8,
-      "change_pct": -8.663883089770351,
-      "time": "20261126161456",
-      "quote_date": "2026-11-26",
+      "price": 88.0,
+      "prev_close": 90.21,
+      "change_pct": -2.4498392639396904,
+      "time": "20261130161451",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 87.5,
-        "东方财富": 87.5
+        "腾讯": 88.0,
+        "东方财富": 88.0
       },
       "stale": false
     },
@@ -1409,16 +1409,16 @@
       "secid": "0.300913",
       "quote_symbol": "sz300913",
       "chain": "高速铜缆 / 连接器",
-      "price": 26.81,
-      "prev_close": 27.12,
-      "change_pct": -1.1430678466076816,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 30.93,
+      "prev_close": 29.53,
+      "change_pct": 4.740941415509647,
+      "time": "20261130161433",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 26.81,
-        "东方财富": 26.81
+        "腾讯": 30.93,
+        "东方财富": 30.93
       },
       "stale": false
     },
@@ -1431,16 +1431,16 @@
       "secid": "0.000021",
       "quote_symbol": "sz000021",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 23.12,
-      "prev_close": 23.0,
-      "change_pct": 0.521739130434784,
-      "time": "20261126161424",
-      "quote_date": "2026-11-26",
+      "price": 27.79,
+      "prev_close": 25.43,
+      "change_pct": 9.280377506881642,
+      "time": "20261130161415",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 23.12,
-        "东方财富": 23.12
+        "腾讯": 27.79,
+        "东方财富": 27.79
       },
       "stale": false
     },
@@ -1453,16 +1453,16 @@
       "secid": "0.002130",
       "quote_symbol": "sz002130",
       "chain": "高速铜缆 / 连接器",
-      "price": 12.6,
-      "prev_close": 12.64,
-      "change_pct": -0.31645569620254443,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 13.74,
+      "prev_close": 13.36,
+      "change_pct": 2.844311377245523,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 12.6,
-        "东方财富": 12.6
+        "腾讯": 13.74,
+        "东方财富": 13.74
       },
       "stale": false
     },
@@ -1475,16 +1475,16 @@
       "secid": "0.300604",
       "quote_symbol": "sz300604",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 167.18,
-      "prev_close": 165.59,
-      "change_pct": 0.9602029108037868,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 238.56,
+      "prev_close": 200.62,
+      "change_pct": 18.91137473831124,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 167.18,
-        "东方财富": 167.18
+        "腾讯": 238.56,
+        "东方财富": 238.56
       },
       "stale": false
     },
@@ -1497,16 +1497,16 @@
       "secid": "1.688676",
       "quote_symbol": "sh688676",
       "chain": "液冷 / 电源 / AI电力系统",
-      "price": 45.23,
-      "prev_close": 45.7,
-      "change_pct": -1.0284463894967288,
-      "time": "20261126161450",
-      "quote_date": "2026-11-26",
+      "price": 52.13,
+      "prev_close": 49.76,
+      "change_pct": 4.762861736334423,
+      "time": "20261130161450",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 45.23,
-        "东方财富": 45.23
+        "腾讯": 52.13,
+        "东方财富": 52.13
       },
       "stale": false
     },
@@ -1519,16 +1519,16 @@
       "secid": "0.300442",
       "quote_symbol": "sz300442",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 44.42,
-      "prev_close": 43.9,
-      "change_pct": 1.1845102505694927,
-      "time": "20261126161448",
-      "quote_date": "2026-11-26",
+      "price": 52.31,
+      "prev_close": 50.41,
+      "change_pct": 3.7690934338425075,
+      "time": "20261130161415",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 44.42,
-        "东方财富": 44.42
+        "腾讯": 52.31,
+        "东方财富": 52.31
       },
       "stale": false
     },
@@ -1541,16 +1541,16 @@
       "secid": "0.300693",
       "quote_symbol": "sz300693",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 28.52,
-      "prev_close": 28.8,
-      "change_pct": -0.9722222222222299,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 32.94,
+      "prev_close": 32.0,
+      "change_pct": 2.937499999999993,
+      "time": "20261130161421",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 28.52,
-        "东方财富": 28.52
+        "腾讯": 32.94,
+        "东方财富": 32.94
       },
       "stale": false
     },
@@ -1563,16 +1563,16 @@
       "secid": "0.301200",
       "quote_symbol": "sz301200",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 125.28,
-      "prev_close": 126.8,
-      "change_pct": -1.1987381703470024,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 153.85,
+      "prev_close": 146.0,
+      "change_pct": 5.37671232876713,
+      "time": "20261130161430",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 125.28,
-        "东方财富": 125.28
+        "腾讯": 153.85,
+        "东方财富": 153.85
       },
       "stale": false
     },
@@ -1585,16 +1585,16 @@
       "secid": "1.688519",
       "quote_symbol": "sh688519",
       "chain": "AI服务器PCB / 覆铜板",
-      "price": 141.35,
-      "prev_close": 137.19,
-      "change_pct": 3.032290983307817,
-      "time": "20261126161459",
-      "quote_date": "2026-11-26",
+      "price": 180.18,
+      "prev_close": 165.79,
+      "change_pct": 8.679654985222275,
+      "time": "20261130161447",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 141.35,
-        "东方财富": 141.35
+        "腾讯": 180.18,
+        "东方财富": 180.18
       },
       "stale": false
     },
@@ -1607,16 +1607,16 @@
       "secid": "0.300870",
       "quote_symbol": "sz300870",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 77.68,
-      "prev_close": 78.06,
-      "change_pct": -0.4868050217781139,
-      "time": "20261126161433",
-      "quote_date": "2026-11-26",
+      "price": 100.45,
+      "prev_close": 93.22,
+      "change_pct": 7.755846384895948,
+      "time": "20261130161403",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 77.68,
-        "东方财富": 77.68
+        "腾讯": 100.45,
+        "东方财富": 100.45
       },
       "stale": false
     },
@@ -1629,16 +1629,16 @@
       "secid": "1.688001",
       "quote_symbol": "sh688001",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 30.75,
-      "prev_close": 30.98,
-      "change_pct": -0.742414460942542,
-      "time": "20261126161446",
-      "quote_date": "2026-11-26",
+      "price": 38.03,
+      "prev_close": 35.36,
+      "change_pct": 7.550904977375561,
+      "time": "20261130161500",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 30.75,
-        "东方财富": 30.75
+        "腾讯": 38.03,
+        "东方财富": 38.03
       },
       "stale": false
     },
@@ -1651,16 +1651,16 @@
       "secid": "1.688126",
       "quote_symbol": "sh688126",
       "chain": "先进制程 / 设备 / 材料 / 封装",
-      "price": 18.82,
-      "prev_close": 19.94,
-      "change_pct": -5.616850551654973,
-      "time": "20261126161458",
-      "quote_date": "2026-11-26",
+      "price": 23.48,
+      "prev_close": 22.04,
+      "change_pct": 6.533575317604368,
+      "time": "20261130161448",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 18.82,
-        "东方财富": 18.82
+        "腾讯": 23.48,
+        "东方财富": 23.48
       },
       "stale": false
     },
@@ -1673,16 +1673,16 @@
       "secid": "0.301018",
       "quote_symbol": "sz301018",
       "chain": "AI服务器 / 算力基础设施",
-      "price": 49.51,
-      "prev_close": 49.71,
-      "change_pct": -0.40233353450011,
-      "time": "20261126161457",
-      "quote_date": "2026-11-26",
+      "price": 69.72,
+      "prev_close": 59.0,
+      "change_pct": 18.16949152542373,
+      "time": "20261130161439",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 49.51,
-        "东方财富": 49.51
+        "腾讯": 69.72,
+        "东方财富": 69.72
       },
       "stale": false
     },
@@ -1695,16 +1695,16 @@
       "secid": "0.301308",
       "quote_symbol": "sz301308",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 178.88,
-      "prev_close": 178.4,
-      "change_pct": 0.2690582959641308,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 225.0,
+      "prev_close": 203.15,
+      "change_pct": 10.755599310854036,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 178.88,
-        "东方财富": 178.88
+        "腾讯": 225.0,
+        "东方财富": 225.0
       },
       "stale": false
     },
@@ -1717,16 +1717,16 @@
       "secid": "0.300857",
       "quote_symbol": "sz300857",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 118.62,
-      "prev_close": 117.01,
-      "change_pct": 1.3759507734381726,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 150.91,
+      "prev_close": 138.41,
+      "change_pct": 9.031139368542739,
+      "time": "20261130161445",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 118.62,
-        "东方财富": 118.62
+        "腾讯": 150.91,
+        "东方财富": 150.91
       },
       "stale": false
     },
@@ -1739,16 +1739,16 @@
       "secid": "1.688525",
       "quote_symbol": "sh688525",
       "chain": "HBM / 存储 / 内存接口",
-      "price": 113.22,
-      "prev_close": 115.28,
-      "change_pct": -1.7869535045107576,
-      "time": "20261126161451",
-      "quote_date": "2026-11-26",
+      "price": 147.53,
+      "prev_close": 130.96,
+      "change_pct": 12.652718387293827,
+      "time": "20261130161441",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 113.22,
-        "东方财富": 113.22
+        "腾讯": 147.53,
+        "东方财富": 147.53
       },
       "stale": false
     },
@@ -1761,16 +1761,16 @@
       "secid": "0.300563",
       "quote_symbol": "sz300563",
       "chain": "高速铜缆 / 连接器",
-      "price": 16.4,
-      "prev_close": 16.4,
-      "change_pct": 0.0,
-      "time": "20261126161445",
-      "quote_date": "2026-11-26",
+      "price": 20.5,
+      "prev_close": 18.06,
+      "change_pct": 13.510520487264689,
+      "time": "20261130161457",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 16.4,
-        "东方财富": 16.4
+        "腾讯": 20.5,
+        "东方财富": 20.5
       },
       "stale": false
     }
@@ -1782,16 +1782,16 @@
       "quote_symbol": "sh000300",
       "secid": "1.000300",
       "market": "指数",
-      "price": 3900.55,
-      "prev_close": 3898.24,
-      "change_pct": 0.05925751108193378,
-      "time": "20261126161409",
-      "quote_date": "2026-11-26",
+      "price": 4114.32,
+      "prev_close": 4063.06,
+      "change_pct": 1.2616107072009664,
+      "time": "20261130161409",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 3900.55,
-        "东方财富": 3900.55
+        "腾讯": 4114.32,
+        "东方财富": 4114.32
       },
       "stale": false
     },
@@ -1801,16 +1801,16 @@
       "quote_symbol": "sh000688",
       "secid": "1.000688",
       "market": "指数",
-      "price": 1169.99,
-      "prev_close": 1186.14,
-      "change_pct": -1.3615593437536933,
-      "time": "20261126161409",
-      "quote_date": "2026-11-26",
+      "price": 1422.0,
+      "prev_close": 1346.25,
+      "change_pct": 5.626740947075204,
+      "time": "20261130161409",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 1169.99,
-        "东方财富": 1169.99
+        "腾讯": 1422.0,
+        "东方财富": 1422.0
       },
       "stale": false
     },
@@ -1820,16 +1820,16 @@
       "quote_symbol": "sz399006",
       "secid": "0.399006",
       "market": "指数",
-      "price": 2189.82,
-      "prev_close": 2183.58,
-      "change_pct": 0.28576924133763004,
-      "time": "20261126161430",
-      "quote_date": "2026-11-26",
+      "price": 2542.18,
+      "prev_close": 2443.96,
+      "change_pct": 4.018887379498848,
+      "time": "20261130161418",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情｜东方财富对账通过",
       "verification": "双源一致",
       "source_prices": {
-        "腾讯": 2189.82,
-        "东方财富": 2189.82
+        "腾讯": 2542.18,
+        "东方财富": 2542.18
       },
       "stale": false
     },
@@ -1838,11 +1838,11 @@
       "company": "恒生科技指数",
       "quote_symbol": "hkHSTECH",
       "market": "指数",
-      "price": 3417.38,
-      "prev_close": 3378.26,
-      "change_pct": 1.157992576059863,
-      "time": "2026/11/26 16:08:28",
-      "quote_date": "2026-11-26",
+      "price": 3671.79,
+      "prev_close": 3637.88,
+      "change_pct": 0.9321362991632443,
+      "time": "2026/11/30 16:08:38",
+      "quote_date": "2026-11-30",
       "source": "腾讯行情",
       "verification": "腾讯有效；备用源本轮不可用",
       "stale": false
