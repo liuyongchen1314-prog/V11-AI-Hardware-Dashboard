@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:08:35.015133+08:00",
+  "generated_at": "2026-12-23T00:05:11.745681+08:00",
   "status": "完成80/80",
   "failures": [],
   "companies": [
@@ -13,6 +13,13 @@
       "quote_symbol": "sz300308",
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
+        {
+          "title": "中际旭创:H股公告(翌日披露报表)",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993907",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
         {
           "title": "中际旭创:H股公告(翌日披露报表)",
           "notice_date": "2026-12-22 00:00:00",
@@ -75,13 +82,6 @@
           "art_code": "AN202612071832455160",
           "source": "东方财富公告索引",
           "revaluation_trigger": true
-        },
-        {
-          "title": "中际旭创:H股公告(翌日披露报表)",
-          "notice_date": "2026-12-05 00:00:00",
-          "art_code": "AN202612041832392681",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
@@ -98,6 +98,13 @@
       "quote_symbol": "sh688008",
       "chain": "HBM / 存储 / 内存接口",
       "announcements": [
+        {
+          "title": "澜起科技:H股公告-根据2026年H股激励计划授予股份奖励",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994391",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
         {
           "title": "澜起科技:澜起科技2026年第一次临时股东会决议公告",
           "notice_date": "2026-12-11 00:00:00",
@@ -158,13 +165,6 @@
           "title": "澜起科技:H股公告-翌日披露报表",
           "notice_date": "2026-11-19 00:00:00",
           "art_code": "AN202611181831832762",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "澜起科技:H股公告-翌日披露报表",
-          "notice_date": "2026-11-18 00:00:00",
-          "art_code": "AN202611171831789667",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -708,6 +708,13 @@
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
         {
+          "title": "天孚通信:回购股份注销完成暨股份变动公告",
+          "notice_date": "2026-12-22 00:00:00",
+          "art_code": "AN202612221832993786",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
+        {
           "title": "天孚通信:投资者关系活动记录表",
           "notice_date": "2026-12-16 00:00:00",
           "art_code": "AN202612161832796155",
@@ -769,13 +776,6 @@
           "art_code": "AN202611221831933682",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "天孚通信:关于公司近期经营情况和回购公司股份进展的公告",
-          "notice_date": "2026-11-18 00:00:00",
-          "art_code": "AN202611181831832780",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": true
         }
       ],
       "tushare_income": null,
@@ -1218,6 +1218,13 @@
       "chain": "HBM / 存储 / 内存接口",
       "announcements": [
         {
+          "title": "紫光股份:关于为子公司提供担保的进展公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991827",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "紫光股份:关于召开2026年第十次临时股东会的通知",
           "notice_date": "2026-12-11 00:00:00",
           "art_code": "AN202612101832585227",
@@ -1277,13 +1284,6 @@
           "title": "紫光股份:关于使用部分闲置自有资金进行委托理财的公告",
           "notice_date": "2026-12-02 00:00:00",
           "art_code": "AN202612011832263595",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "紫光股份:关于与清华大学联合建立清华大学—紫光交叉智能联合研究中心的公告",
-          "notice_date": "2026-12-02 00:00:00",
-          "art_code": "AN202612011832263590",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -1473,6 +1473,13 @@
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
         {
+          "title": "源杰科技:陕西源杰半导体科技股份有限公司关于签订日常经营重大订单的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993598",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "源杰科技:陕西源杰半导体科技股份有限公司关于2025年限制性股票激励计划首次授予部分第一个归属期归属结果暨股票上市公告",
           "notice_date": "2026-12-17 00:00:00",
           "art_code": "AN202612161832788844",
@@ -1532,13 +1539,6 @@
           "title": "源杰科技:陕西源杰半导体科技股份有限公司关于继续使用闲置自有资金进行现金管理的公告",
           "notice_date": "2026-12-08 00:00:00",
           "art_code": "AN202612071832443167",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "源杰科技:陕西源杰半导体科技股份有限公司关于召开2026年第四次临时股东会的通知",
-          "notice_date": "2026-12-08 00:00:00",
-          "art_code": "AN202612071832443168",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -1728,6 +1728,20 @@
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
         {
+          "title": "光迅科技:申万宏源证券承销保荐有限责任公司关于武汉光迅科技股份有限公司2025年度向特定对象发行股票部分限售股上市流通的核查意见",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832992135",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "光迅科技:武汉光迅科技股份有限公司关于向特定对象发行股票限售股份解除限售并上市流通的提示性公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832992133",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "光迅科技:武汉光迅科技股份有限公司关于变更公司董事长的公告",
           "notice_date": "2026-12-22 00:00:00",
           "art_code": "AN202612211832955702",
@@ -1782,20 +1796,6 @@
           "art_code": "AN202612091832516606",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "光迅科技:武汉光迅科技股份有限公司董事会薪酬与考核委员会关于2022年限制性股票激励计划暂缓授予的限制性股票第二个解除限售期解除限售条件成就的核查意见",
-          "notice_date": "2026-12-10 00:00:00",
-          "art_code": "AN202612091832516608",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "光迅科技:上海荣正企业咨询服务(集团)股份有限公司关于武汉光迅科技股份有限公司2022年限制性股票激励计划暂缓授予部分第二个解除限售期解除限售条件成就事项之独立财务顾问报告",
-          "notice_date": "2026-12-10 00:00:00",
-          "art_code": "AN202612091832516546",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
@@ -1812,6 +1812,20 @@
       "quote_symbol": "sh600406",
       "chain": "液冷 / 电源 / AI电力系统",
       "announcements": [
+        {
+          "title": "国电南瑞:上海东方华银律师事务所关于国电南瑞科技股份有限公司2021年限制性股票激励计划回购注销部分限制性股票实施情况之法律意见书",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991134",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
+        {
+          "title": "国电南瑞:国电南瑞关于部分股权激励限制性股票回购注销实施公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991135",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
         {
           "title": "国电南瑞:国电南瑞2026年第二次临时股东会会议资料",
           "notice_date": "2026-12-11 00:00:00",
@@ -1865,20 +1879,6 @@
           "title": "国电南瑞:2026年第三季度业绩说明会投资者关系活动记录表",
           "notice_date": "2026-11-04 00:00:00",
           "art_code": "AN202611041831403161",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "国电南瑞:国电南瑞关于以集中竞价交易方式股份回购进展情况的公告",
-          "notice_date": "2026-11-03 00:00:00",
-          "art_code": "AN202611021831313715",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": true
-        },
-        {
-          "title": "国电南瑞:国电南瑞关于公司高级管理人员辞职的公告",
-          "notice_date": "2026-10-31 00:00:00",
-          "art_code": "AN202610301831232305",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -2068,6 +2068,13 @@
       "chain": "AI服务器PCB / 覆铜板",
       "announcements": [
         {
+          "title": "胜宏科技:H股公告-翌日披露報表",
+          "notice_date": "2026-12-22 00:00:00",
+          "art_code": "AN202612221832995660",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "胜宏科技:H股公告-翌日披露报表",
           "notice_date": "2026-12-16 00:00:00",
           "art_code": "AN202612161832794226",
@@ -2127,13 +2134,6 @@
           "title": "胜宏科技:H股公告-翌日披露报表",
           "notice_date": "2026-12-07 00:00:00",
           "art_code": "AN202612071832453410",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "胜宏科技:H股公告-证券变动月报表",
-          "notice_date": "2026-12-04 00:00:00",
-          "art_code": "AN202612041832392039",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -2507,6 +2507,41 @@
       "chain": "液冷 / 电源 / AI电力系统",
       "announcements": [
         {
+          "title": "思源电气:独立董事关于公司第九届董事会第九次会议相关事项的独立意见",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994171",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "思源电气:思源电气2023年股票期权激励计划调整行权价格的法律意见书",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994153",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "思源电气:第九届董事会薪酬与考核委员会关于调整2023年股票期权激励计划行权价格的审议意见",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994156",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "思源电气:关于调整2023年股票期权激励计划行权价格的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994160",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "思源电气:第九届董事会第九次会议决议公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832989326",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "思源电气:投资者活动关系记录表",
           "notice_date": "2026-12-19 00:00:00",
           "art_code": "AN202612181832883489",
@@ -2538,41 +2573,6 @@
           "title": "思源电气:关于控股子公司稊米汽车增资扩股暨公司放弃优先认购权的公告",
           "notice_date": "2026-12-12 00:00:00",
           "art_code": "AN202612111832625515",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "思源电气:2026年第一次临时股东会决议公告",
-          "notice_date": "2026-12-01 00:00:00",
-          "art_code": "AN202612011832253615",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "思源电气:思源电气2026年第一次临时股东会法律意见书",
-          "notice_date": "2026-12-01 00:00:00",
-          "art_code": "AN202611301832221592",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "思源电气:关于子公司江苏思源新能源科技有限公司完成工商变更登记的公告",
-          "notice_date": "2026-11-26 00:00:00",
-          "art_code": "AN202611251832035189",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "思源电气:关于2026年中期利润分配方案的公告",
-          "notice_date": "2026-11-13 00:00:00",
-          "art_code": "AN202611121831664123",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "思源电气:关于召开2026年第一次临时股东会的通知",
-          "notice_date": "2026-11-13 00:00:00",
-          "art_code": "AN202611121831664120",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -2762,6 +2762,13 @@
       "chain": "先进制程 / 设备 / 材料 / 封装",
       "announcements": [
         {
+          "title": "安集科技:2026年第三次临时股东会会议资料",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832992121",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "安集科技:关于召开2026年第三次临时股东会的通知",
           "notice_date": "2026-12-15 00:00:00",
           "art_code": "AN202612141832696436",
@@ -2821,13 +2828,6 @@
           "title": "安集科技:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
           "notice_date": "2026-11-20 00:00:00",
           "art_code": "AN202611191831864687",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "安集科技:关于召开2026年第三季度业绩说明会的公告",
-          "notice_date": "2026-11-19 00:00:00",
-          "art_code": "AN202611181831821970",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -2932,6 +2932,13 @@
       "chain": "AI服务器PCB / 覆铜板",
       "announcements": [
         {
+          "title": "广合科技:H股公告-翌日披露报表",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832996189",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "广合科技:2026年第三次临时股东会决议公告",
           "notice_date": "2026-12-18 00:00:00",
           "art_code": "AN202612171832834792",
@@ -2993,13 +3000,6 @@
           "art_code": "AN202611301832218822",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "广合科技:关于回购股份比例达到1%暨回购进展公告",
-          "notice_date": "2026-12-01 00:00:00",
-          "art_code": "AN202611301832214366",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": true
         }
       ],
       "tushare_income": null,
@@ -3016,6 +3016,20 @@
       "quote_symbol": "sh600487",
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
+        {
+          "title": "亨通光电:安徽承义律师事务所关于江苏亨通光电股份有限公司2024年限制性股票激励计划回购注销部分限制性股票实施情况的法律意见书",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993993",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
+        {
+          "title": "亨通光电:亨通光电关于2024年限制性股票激励计划部分限制性股票回购注销实施公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993992",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
         {
           "title": "亨通光电:安徽承义律师事务所关于江苏亨通光电股份有限公司召开2026年第六次临时股东会的法律意见书",
           "notice_date": "2026-12-22 00:00:00",
@@ -3071,24 +3085,10 @@
           "art_code": "AN202612111832634128",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "亨通光电:亨通光电独立董事关于第九届董事会第二十二次会议相关事项的独立意见",
-          "notice_date": "2026-12-12 00:00:00",
-          "art_code": "AN202612111832634131",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "亨通光电:亨通光电关于公司2027年度开展外汇套期保值业务的公告",
-          "notice_date": "2026-12-12 00:00:00",
-          "art_code": "AN202612111832634127",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
-      "revaluation_trigger": false,
+      "revaluation_trigger": true,
       "source": "东方财富公告索引"
     },
     {
@@ -3796,6 +3796,27 @@
       "chain": "AI服务器 / 算力基础设施",
       "announcements": [
         {
+          "title": "中兴通讯:关于控股股东持股比例被动稀释触及1%和5%整数倍的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994128",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "中兴通讯:完成根据一般性授权发行新H股",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993955",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "中兴通讯:关于按照《香港上市规则》公布翌日披露报表的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993981",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "中兴通讯:根据一般性授权发行新H股",
           "notice_date": "2026-12-17 00:00:00",
           "art_code": "AN202612161832797773",
@@ -3843,27 +3864,6 @@
           "art_code": "AN202611091831555141",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "中兴通讯:中兴通讯股份有限公司2026年面向专业投资者公开发行科技创新可续期公司债券(第一期)票面利率公告",
-          "notice_date": "2026-11-06 00:00:00",
-          "art_code": "AN202611061831503348",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "中兴通讯:关于延长中兴通讯股份有限公司2026年面向专业投资者公开发行科技创新可续期公司债券(第一期)簿记建档时间的公告",
-          "notice_date": "2026-11-06 00:00:00",
-          "art_code": "AN202611061831501162",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "中兴通讯:中兴通讯股份有限公司2026年面向专业投资者公开发行公司债券更名公告",
-          "notice_date": "2026-11-05 00:00:00",
-          "art_code": "AN202611051831450814",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
@@ -3880,6 +3880,13 @@
       "quote_symbol": "sh688668",
       "chain": "高速铜缆 / 连接器",
       "announcements": [
+        {
+          "title": "鼎通科技:关于“鼎通转债”开始转股的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832992620",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
         {
           "title": "鼎通科技:关于可转债投资者适当性要求的风险提示性公告",
           "notice_date": "2026-12-22 00:00:00",
@@ -3940,13 +3947,6 @@
           "title": "鼎通科技:关于本次限制性股票归属登记完成后调整“鼎通转债”转股价格的公告",
           "notice_date": "2026-12-04 00:00:00",
           "art_code": "AN202612031832344186",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "鼎通科技:关于可转债投资者适当性要求的风险提示性公告",
-          "notice_date": "2026-12-01 00:00:00",
-          "art_code": "AN202611301832213444",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -4221,6 +4221,27 @@
       "chain": "先进制程 / 设备 / 材料 / 封装",
       "announcements": [
         {
+          "title": "鼎龙股份:关于公司第六期回购股份计划的首次回购公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994121",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
+        {
+          "title": "鼎龙股份:招商证券股份有限公司关于湖北鼎龙控股股份有限公司2026年度持续督导培训情况的报告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994122",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "鼎龙股份:招商证券股份有限公司关于湖北鼎龙控股股份有限公司2026年度持续督导定期现场检查报告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832994061",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "鼎龙股份:关于控股股东部分股份解除质押的公告",
           "notice_date": "2026-12-12 00:00:00",
           "art_code": "AN202612111832622510",
@@ -4268,27 +4289,6 @@
           "art_code": "AN202611261832075923",
           "source": "东方财富公告索引",
           "revaluation_trigger": true
-        },
-        {
-          "title": "300054鼎龙股份投资者关系管理信息20261120",
-          "notice_date": "2026-11-20 00:00:00",
-          "art_code": "AN202611201831906812",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "鼎龙股份:第六届董事会第十九次会议决议公告",
-          "notice_date": "2026-11-19 00:00:00",
-          "art_code": "AN202611181831823275",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "鼎龙股份:招商证券股份有限公司关于湖北鼎龙控股股份有限公司不提前赎回鼎龙转债的核查意见",
-          "notice_date": "2026-11-19 00:00:00",
-          "art_code": "AN202611181831823268",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
@@ -4660,6 +4660,13 @@
       "chain": "AI网络 / 光互连 / CPO",
       "announcements": [
         {
+          "title": "仕佳光子:关于2026年度向特定对象发行A股股票申请收到上海证券交易所审核意见通知的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832993448",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "仕佳光子:投资者关系活动记录表2026-012",
           "notice_date": "2026-12-17 00:00:00",
           "art_code": "AN202612171832828124",
@@ -4719,13 +4726,6 @@
           "title": "仕佳光子:关于召开2026年第三季度业绩说明会的公告",
           "notice_date": "2026-11-25 00:00:00",
           "art_code": "AN202611241831997475",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "7-1河南仕佳光子科技股份有限公司与华泰联合证券有限责任公司关于河南仕佳光子科技股份有限公司向特定对象发行股票申请文件的审核问询函的回复(河南仕佳光子科技股份有限公司)",
-          "notice_date": "2026-11-20 00:00:00",
-          "art_code": "AN202611201831902065",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -5170,6 +5170,13 @@
       "chain": "HBM / 存储 / 内存接口",
       "announcements": [
         {
+          "title": "深科技:关于公开挂牌出售参股公司股权的进展公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991744",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "深科技:2026年度(第三次)临时股东会决议公告",
           "notice_date": "2026-12-17 00:00:00",
           "art_code": "AN202612161832793914",
@@ -5231,13 +5238,6 @@
           "art_code": "AN202611301832213888",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
-        },
-        {
-          "title": "深科技:关于召开2026年度(第三次)临时股东会的通知",
-          "notice_date": "2026-12-01 00:00:00",
-          "art_code": "AN202611301832213883",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
@@ -5254,6 +5254,13 @@
       "quote_symbol": "sz002130",
       "chain": "高速铜缆 / 连接器",
       "announcements": [
+        {
+          "title": "沃尔核材:投资者关系活动记录表",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832995678",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
         {
           "title": "沃尔核材:关于公司合计持股5%以上股东与其一致行动人签署《＜一致行动协议＞补充协议》的公告",
           "notice_date": "2026-12-22 00:00:00",
@@ -5314,13 +5321,6 @@
           "title": "沃尔核材:H股公告:翌日披露报表",
           "notice_date": "2026-12-01 00:00:00",
           "art_code": "AN202611301832218935",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "沃尔核材:H股公告:翌日披露报表",
-          "notice_date": "2026-11-28 00:00:00",
-          "art_code": "AN202611271832116817",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -5425,6 +5425,13 @@
       "chain": "液冷 / 电源 / AI电力系统",
       "announcements": [
         {
+          "title": "金盘科技:关于聘任公司轮值总裁的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832984707",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "金盘科技:关于“金05转债”付息的公告",
           "notice_date": "2026-12-18 00:00:00",
           "art_code": "AN202612171832832397",
@@ -5484,13 +5491,6 @@
           "title": "金盘科技:关于聘任公司副总裁的公告",
           "notice_date": "2026-12-01 00:00:00",
           "art_code": "AN202611301832211912",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "金盘科技:关于控股股东及部分高级管理人员增持股份计划公告",
-          "notice_date": "2026-11-21 00:00:00",
-          "art_code": "AN202611201831902649",
           "source": "东方财富公告索引",
           "revaluation_trigger": false
         }
@@ -5765,6 +5765,27 @@
       "chain": "AI服务器PCB / 覆铜板",
       "announcements": [
         {
+          "title": "南亚新材:2026年第五次临时股东会决议公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991427",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
+          "title": "南亚新材:关于回购注销公司2025年员工持股计划未解锁股份并减少公司注册资本暨通知债权人的公告",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991426",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": true
+        },
+        {
+          "title": "南亚新材:国浩律师(上海)事务所关于南亚新材料科技股份有限公司2026年第五次临时股东会的法律意见书",
+          "notice_date": "2026-12-23 00:00:00",
+          "art_code": "AN202612221832991428",
+          "source": "东方财富公告索引",
+          "revaluation_trigger": false
+        },
+        {
           "title": "南亚新材:关于聘请H股发行并上市审计机构的公告",
           "notice_date": "2026-12-16 00:00:00",
           "art_code": "AN202612151832742031",
@@ -5812,27 +5833,6 @@
           "art_code": "AN202612031832340309",
           "source": "东方财富公告索引",
           "revaluation_trigger": true
-        },
-        {
-          "title": "南亚新材:第四届董事会第六次会议决议公告",
-          "notice_date": "2026-12-04 00:00:00",
-          "art_code": "AN202612031832340314",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "南亚新材:公司章程(2026年12月)",
-          "notice_date": "2026-12-04 00:00:00",
-          "art_code": "AN202612031832340311",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
-        },
-        {
-          "title": "南亚新材:2026年第五次临时股东会会议资料",
-          "notice_date": "2026-12-04 00:00:00",
-          "art_code": "AN202612031832340312",
-          "source": "东方财富公告索引",
-          "revaluation_trigger": false
         }
       ],
       "tushare_income": null,
